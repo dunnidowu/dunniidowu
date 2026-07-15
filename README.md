@@ -1,7 +1,7 @@
 # Hi, I'm Dunni 👋
 
 Welcome to my GitHub!  
-I'm currently a **senior at Strathcona Christian Academy Secondary** with a passion for coding, creativity, and continuous learning.
+I'm currently an **incoming Computer Science first-year at the University of Waterloo** with a passion for coding, creativity, and continuous learning.
 
 ---
 
