@@ -18,7 +18,7 @@ I'm currently a **senior at Strathcona Christian Academy Secondary** with a pass
 
 - [WISEST Summer Project](https://github.com/dunnidowu/WISEST-Summer-Project)
 - [Nasa Space Apps Hackathon 2025 Project](https://github.com/dunniidowu/NASA-Space-Apps-2025)
-- [Accounting Chatbot (in progress)](https://github.com/dunniidowu/Accounting-Chatbot)
+- [Accounting Chatbot](https://github.com/dunniidowu/Accounting-Chatbot) (in progress)
   
 ---
 
