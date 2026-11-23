@@ -1,13 +1,13 @@
 # Hi, I'm Dunni 👋
 
 Welcome to my GitHub!  
-I'm currently an **incoming Computer Science first-year at the University of Waterloo** with a passion for coding, creativity, and continuous learning.
+I'm currently an **first year Computer Science Student at the University of Waterloo** with a passion for coding, creativity, and continuous learning.
 
 ---
 
 ## 👩‍💻 About Me
 
-- 🎓 High school senior
+- 🎓 1st yr in uni
 - 🐍 Intermediate Python developer
 - 💡 Favorite project: [WISEST Summer Project](https://github.com/dunnidowu/WISEST-Summer-Project)
 - 🧶 I love coding, knitting, and crocheting
