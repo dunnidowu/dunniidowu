@@ -9,7 +9,7 @@ I'm currently an **first year Computer Science Student at the University of Wate
 
 - 🎓 1st yr in uni
 - 🐍 Intermediate Python developer
-- 💡 Favorite project: [WISEST Summer Project](https://github.com/dunnidowu/WISEST-Summer-Project)
+- 💡 Favorite project: [WISEST Summer Project](https://github.com/dunniidowu/WISEST-Summer-Project)
 - 🧶 I love coding, knitting, and crocheting
 
 ---
